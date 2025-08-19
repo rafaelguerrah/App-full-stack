@@ -21,7 +21,7 @@ Este é um projeto básico de login utilizando Node.js com o framework Express. 
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/login-simples.git
+   git clone https://github.com/rafaelguerrah/App-full-stack.git
    cd login-simples
    ```
 
@@ -40,10 +40,10 @@ Este é um projeto básico de login utilizando Node.js com o framework Express. 
 ```
 
 ## ✅ Login Simulado
-O backend aceita apenas o seguinte par de credenciais:
-• 	Email: teste@email.com
-• 	Senha: 123456
-Qualquer outro valor retornará uma mensagem de erro.
+- O backend aceita apenas o seguinte par de credenciais:
+- • 	Email: teste@email.com
+- • 	Senha: 123456
+- Qualquer outro valor retornará uma mensagem de erro.
 
 ## 🧠 Aprendizado
 Este projeto é ideal para quem está começando com Node.js e quer entender como o frontend se comunica com o backend usando JavaScript puro e Express, sem complicações.
