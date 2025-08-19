@@ -30,11 +30,16 @@ Este é um projeto básico de login utilizando Node.js com o framework Express. 
    npm install express
 ```
 
-3. Execute a aplicação:
+3. Instale dependências:
+ ```bash
+   npm install 
+```
+
+4. Execute a aplicação:
 ```bash
    node app.js
 ```
-4. Acesse no navegador:
+5. Acesse no navegador:
 ```bash
    node app.js
 ```
